@@ -67,4 +67,4 @@ Assicurati di avere installato sul tuo computer:
    ```
 
 
-   ![Schermata del Gestionale](immagini/app.png)
+   ![Schermata del Gestionale](./app.png)
