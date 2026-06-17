@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="685.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="upo20049427.trialapp2_0.control.CercaPazienteNomeController">
+   <children>
+      <Label layoutX="144.0" layoutY="37.0" prefHeight="46.0" prefWidth="313.0" text="Inserire il nome/ID del paziente da cercare">
+         <font>
+            <Font name="Liberation Serif Bold" size="16.0" />
+         </font>
+      </Label>
+      <Button fx:id="cancelPazienteNome" layoutX="257.0" layoutY="627.0" mnemonicParsing="false" onAction="#ActionCancelNome" prefHeight="26.0" prefWidth="76.0" text="Cancel" />
+      <TextField fx:id="textNome" layoutX="295.0" layoutY="136.0" />
+      <Label fx:id="labelNome" alignment="CENTER_RIGHT" layoutX="144.0" layoutY="130.0" prefHeight="37.0" prefWidth="95.0" text="Nome/ID">
+         <font>
+            <Font name="Liberation Serif Bold" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="INvioCerca" layoutX="248.0" layoutY="570.0" mnemonicParsing="false" onAction="#ActionInvioNomeCerca" prefHeight="37.0" prefWidth="95.0" text="INVIO">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <ListView fx:id="ListViewInserimento" layoutX="158.0" layoutY="208.0" prefHeight="305.0" prefWidth="284.0" />
+   </children>
+</Pane>

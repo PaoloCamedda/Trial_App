@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="upo20049427.trialapp2_0.control.EliminaPazienteController">
+   <children>
+      <Button fx:id="buttonCancelEliminaPaziente" layoutX="273.0" layoutY="354.0" mnemonicParsing="false" onAction="#ActionCancelEliminaPaziente" prefHeight="26.0" prefWidth="64.0" text="Cancel" />
+      <Label alignment="CENTER" layoutX="94.0" layoutY="40.0" prefHeight="46.0" prefWidth="412.0" text="Inserire il nome della persona da eliminare dal data base">
+         <font>
+            <Font name="Liberation Serif Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="labelNomeRimuovi" alignment="CENTER_RIGHT" layoutX="164.0" layoutY="151.0" prefHeight="37.0" prefWidth="95.0" text="Nome">
+         <font>
+            <Font name="Liberation Serif Bold" size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="textNomeRimuovi" layoutX="300.0" layoutY="157.0" />
+      <Button fx:id="invioEliminaPaziente" layoutX="263.0" layoutY="283.0" mnemonicParsing="false" onAction="#ActionInvioElminapaz" prefHeight="46.0" prefWidth="83.0" text="INVIO">
+         <font>
+            <Font name="Liberation Serif Bold" size="13.0" />
+         </font>
+      </Button>
+   </children>
+</Pane>

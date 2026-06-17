@@ -1,0 +1,113 @@
+ID: paolo
+Anno di nascita: 1998-07-27
+Data di registrazione: 2024-02-12
+Visite:
+	Data: 2004-04-17
+	Temperatura: 36.68016194331984
+	Pressione: MEDIA
+	Peso: 56.0
+	Capacita_polmonare: ALTA
+
+	Data: 2006-04-23
+	Temperatura: 36.0
+	Pressione: null
+	Peso: 50.0
+	Capacita_polmonare: null
+
+
+ID: giorgia
+Anno di nascita: 2002-02-06
+Data di registrazione: 2024-02-12
+Visite:
+	Data: 2004-12-03
+	Temperatura: 37.068825910931174
+	Pressione: MEDIA
+	Peso: 46.6
+	Capacita_polmonare: MEDIA
+
+	Data: 2002-03-10
+	Temperatura: 35.51417004048583
+	Pressione: ALTA
+	Peso: 20.4
+	Capacita_polmonare: BASSA
+
+
+ID: 9821
+Anno di nascita: 2001-10-24
+Data di registrazione: 2024-02-12
+Visite:
+
+ID: 9230
+Anno di nascita: 2005-06-18
+Data di registrazione: 2024-02-12
+Visite:
+
+ID: 6749
+Anno di nascita: 1993-05-23
+Data di registrazione: 2024-02-12
+Visite:
+
+ID: styve
+Anno di nascita: 2005-06-25
+Data di registrazione: 2024-02-13
+Visite:
+
+ID: mimmo
+Anno di nascita: 1965-06-24
+Data di registrazione: 2024-02-14
+Visite:
+	Data: 2012-12-08
+	Temperatura: 36.582995951417004
+	Pressione: ALTA
+	Peso: 68.9
+	Capacita_polmonare: MEDIA
+
+
+ID: emma
+Anno di nascita: 2000-09-03
+Data di registrazione: 2024-02-14
+Visite:
+
+ID: franco
+Anno di nascita: 1965-11-19
+Data di registrazione: 2024-02-16
+Visite:
+	Data: 2000-03-06
+	Temperatura: 35.56275303643724
+	Pressione: MEDIA
+	Peso: null
+	Capacita_polmonare: MEDIA
+
+	Data: 1998-04-23
+	Temperatura: 39.497975708502025
+	Pressione: MEDIA
+	Peso: 60.6
+	Capacita_polmonare: MEDIA
+
+
+ID: donatella
+Anno di nascita: 1995-10-11
+Data di registrazione: 2024-02-16
+Visite:
+	Data: 2020-05-26
+	Temperatura: 36.631578947368425
+	Pressione: null
+	Peso: 60.7
+	Capacita_polmonare: MEDIA
+
+
+ID: 7450
+Anno di nascita: 2003-01-09
+Data di registrazione: 2024-02-16
+Visite:
+
+ID: 1364
+Anno di nascita: 1998-11-27
+Data di registrazione: 2024-02-17
+Visite:
+
+ID: massimo
+Anno di nascita: 1984-08-13
+Data di registrazione: 2024-02-20
+Visite:
+

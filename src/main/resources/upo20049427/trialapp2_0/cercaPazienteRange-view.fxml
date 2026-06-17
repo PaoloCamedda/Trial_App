@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="646.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="upo20049427.trialapp2_0.control.CercaPazienteRangeController">
+   <children>
+      <Spinner fx:id="spinnerMin" editable="true" layoutX="365.0" layoutY="88.0" prefHeight="26.0" prefWidth="92.0" />
+      <Label alignment="CENTER" layoutX="144.0" layoutY="14.0" prefHeight="46.0" prefWidth="313.0" text="Inserire età minima ed età massima">
+         <font>
+            <Font name="Liberation Serif Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="labelMinima" alignment="CENTER_RIGHT" layoutX="144.0" layoutY="83.0" prefHeight="37.0" prefWidth="95.0" text="Età minima">
+         <font>
+            <Font name="Liberation Serif Bold" size="18.0" />
+         </font>
+      </Label>
+      <Spinner fx:id="spinnerMax" editable="true" layoutX="365.0" layoutY="144.0" prefHeight="26.0" prefWidth="92.0" />
+      <Label fx:id="labelMassima" layoutX="144.0" layoutY="139.0" prefHeight="37.0" prefWidth="115.0" text="Età massima">
+         <font>
+            <Font name="Liberation Serif Bold" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="buttonCancelRange" layoutX="264.0" layoutY="609.0" mnemonicParsing="false" onAction="#ActionCancelRange" prefHeight="26.0" prefWidth="75.0" text="Cancel" />
+      <Button fx:id="invioRange" layoutX="255.0" layoutY="192.0" mnemonicParsing="false" onAction="#ActionInvioRange" prefHeight="46.0" prefWidth="92.0" text="INVIO">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <ListView fx:id="listViewEtà" layoutX="120.0" layoutY="265.0" prefHeight="262.0" prefWidth="361.0" />
+   </children>
+</Pane>

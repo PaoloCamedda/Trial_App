@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Button fx:id="InvioId" layoutX="244.0" layoutY="241.0" mnemonicParsing="false" onAction="#ACtionInvioId" prefHeight="57.0" prefWidth="112.0" text="invio" />
+      <Button fx:id="cancelId" layoutX="270.0" layoutY="328.0" mnemonicParsing="false" onAction="#ActionCancelId" text="cancel" />
+      <Label layoutX="32.0" layoutY="23.0" prefHeight="70.0" prefWidth="533.0" text="Inserici nome e nascita" />
+      <Label layoutX="116.0" layoutY="124.0" text="nome" />
+      <Label layoutX="95.0" layoutY="172.0" prefHeight="18.0" prefWidth="112.0" text="nascita" />
+      <TextField fx:id="textNome" layoutX="227.0" layoutY="120.0" />
+      <TextField fx:id="TextNascita" layoutX="227.0" layoutY="168.0" />
+   </children>
+</Pane>

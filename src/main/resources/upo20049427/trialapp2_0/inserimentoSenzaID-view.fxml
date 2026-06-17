@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="upo20049427.trialapp2_0.control.SenzaIDController">
+   <children>
+      <Label alignment="CENTER" layoutX="208.0" layoutY="45.0" prefHeight="45.0" prefWidth="178.0" text="Inserimento senza ID">
+         <font>
+            <Font name="Liberation Serif Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER_RIGHT" layoutX="125.0" layoutY="116.0" prefHeight="29.0" prefWidth="132.0" text="Data di nascita">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
+      <TextField fx:id="textNascitaSenzaID" layoutX="297.0" layoutY="117.0" text="yyyy-mm-dd" />
+      <Button fx:id="buttonInserimentoSenzaID" layoutX="256.0" layoutY="291.0" mnemonicParsing="false" onAction="#ActionInvioSenzaID" prefHeight="45.0" prefWidth="88.0" text="INVIO">
+         <font>
+            <Font name="Liberation Serif Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button fx:id="buttonCancelVisita" layoutX="270.0" layoutY="351.0" mnemonicParsing="false" onAction="#ActionCancelSenzaID" prefHeight="26.0" prefWidth="60.0" text="Cancel" />
+   </children>
+</Pane>
